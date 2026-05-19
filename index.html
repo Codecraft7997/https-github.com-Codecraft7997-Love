@@ -1,0 +1,220 @@
+<!DOCTYPE html><html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Birthday Gift</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+
+    body{
+      background:linear-gradient(135deg,#ffd6e7,#ffeef5);
+      overflow-x:hidden;
+      color:#333;
+    }
+
+    .hearts{
+      position:fixed;width:100%;height:100%;top:0;left:0;
+      pointer-events:none;overflow:hidden;z-index:1;
+    }
+
+    .heart{
+      position:absolute;
+      color:rgba(255,105,180,0.5);
+      animation:float 8s linear infinite;
+      font-size:20px;
+    }
+
+    @keyframes float{
+      0%{transform:translateY(100vh) scale(0.5);opacity:0;}
+      20%{opacity:1;}
+      100%{transform:translateY(-10vh) scale(1.2);opacity:0;}
+    }
+
+    .container{position:relative;z-index:2;padding:40px 20px;}
+
+    .hero{
+      min-height:100vh;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+    }
+
+    .btn{
+      background:#ff4f8b;color:#fff;border:none;
+      padding:14px 30px;border-radius:40px;
+      cursor:pointer;
+    }
+
+    .card{
+      background:rgba(255,255,255,0.6);
+      backdrop-filter:blur(10px);
+      padding:30px;
+      border-radius:25px;
+      max-width:700px;
+      margin-top:40px;
+    }
+
+    .hidden{display:none;}
+
+    .photo{
+      background:#fff;
+      border-radius:20px;
+      padding:10px;
+      margin-top:15px;
+    }
+
+    .photo img{
+      width:100%;
+      height:220px;
+      object-fit:cover;
+      border-radius:15px;
+    }
+
+    .message{
+      margin-top:10px;
+      color:#555;
+      font-size:14px;
+    }
+
+    .nav-btn{
+      margin-top:15px;
+      display:flex;
+      justify-content:space-between;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<div class="hearts"></div>
+
+<!-- PAGE 1 -->
+<section class="hero" id="welcomePage">
+  <h1>Happy Birthday ✨</h1>
+   <p>بصي بقي انا هوريكي ال6 شهور قدام عينك 😂</p>
+  <button class="btn" onclick="openGift()">افتحي المفاجأة 🎁</button>
+</section>
+
+<!-- PAGE 2 -->
+<div class="container hidden" id="giftPage">
+
+  <section class="card page" id="page1">
+    <h2>A Special Message 💌</h2>
+    <p>بصي ي ستي 
+هتبصي ع ايه 😂 معلش معلش لازم اتغالس اه عيد ميلادك بس م مبرر يعني 😂 نتكلم جد بقي جد ولاا جده 😂😂 والله عسل المهم 
+انا 😂 بضان صح معلش انا بعمل كده عشان م عارف اقول ايه بجد كل اللي ف دماغي وعايز اقوله اني بحبك وبس وان نفسي اكمل حياتي معاكي بجد والله لما كنتي تيجي يوم 12/10 اللي فات تساليني امنيه حياتك ايه كنت هقولك ابقي مهندس مثلا تيجي بقي الوقتي تسالي نفس السؤال هقولك ابقي مهندس برضو هقول ايه يعني 😂
+لا لا بهزر امنيتي طبعا انك تفضلي جنبي وسندي وم معني ان انا الراجل يبقي انا اللي سند لا طبعا اه انا سندك وكل حاجه بس الراجل لازم يكون له سند حد حنين ويثق فيه ويحبه وكل الكلام ده انا حسيته معاكي والله وقد ما انت حبتيني انا حبيتك واه انا عارف انت بتحبيني قد ايه بس انا بجد حبيبتك ويمكن اكتر شوفي انت بقي ده قد ايه وهوا اه تقريبا 7 شهور بس زي مقولت قبل كده مره واتنين وتلاته وهفضل اقول طول عمري اني تاريخ ميلادي 13/10/2026 وم كلام ولا اي حاجه من ده كله وانت اكتر واحده عارفه ان انا ملييش ف الكلام وخلاص واه 6 شهور بس ال6 شهور دول م هقول شفت حلاوتك ووحاشتك عشان انت اقسم بالله مفيكي حاجه وحشه ابدا واللي يقول كده هبلعه لسانه انا شفت كنزي وهيا مبسوطه وكنزي وهيا متعصبه وكنزي وهيا مخنوقه وشفت كنزي بكل حالاتهاا ومعني اني مكمل يبقي عايزك ام لعيالي بجد انت عايزه تسمي ايه عشان نسيت كان اسمها ساليا تقريبا وان شاء الله تبقي حلاليييي انا كنت بقول م عارف اقول ايه بس م عارف ده كله جه منين 😂 تعرفي ي كنزي ان انت انضف قلب قابلته ف حياتي بجد تعررفي ان انا حبيبتك بقلبي قبل عيني بجدد احلي حاجه ف دنيتي انت انت الدنيا كلها اصلا والله كان ف امتحان العربيه شعر يعتبر ان اول مره افهم الشعر اصلا 😂 المهم ان الشعر كان ع قيس وليلي تقريبا ف المهم الحاكم بعد ما قيس اتجنن فبعت لليلي عشان يشوفه هيا جميله قد ايه وان قيس عمل ف نفسه كده عشان مين يعني المهم جابهاا لقاها عاديه يعني فقال انها م شديده الجمال وكده فردت عليه رد عمري مهنساه قالت "انت رايتني بعينك وهوا رقاني بقلبههه" هوا ده بقي اللي بقول انت بجد بجد من يوم ما عرفتكك ي كنزي وانا عرفت ان ربنا بيحبني ورزقني باكبر نعمهه والله انت م مجرد حد ف حياتي لا والله انت  حته من قلبي وجودك يريحني وبيبسطني وبيهديني كل حاجه جوايا حرفيا انا بصدق اشوفك مبسوطه ومرتاحه بحس ان يومي كله بيتعدل عارفه انت لما بتبقي منكده الدنيا كلها بتبقي بايظه والله 😂 ي اجمل حاجه حصلتلي ف حياتي واغلى من اي حاجه بجد  انا وعدت نفسي وبوعدك اني اصونك واحافظ عليكي وما اكسركيش ابدا ربنا يخليكي وافضل سبب راحتك 
+ زي ما انت سبب راحه امان ليا
+وعاايز اقولك انك مش مجرد بنت بحبها انت الحياه اللي اتمنيتها من ربنا انت الحلم اللي صحيت عليه ولقيته قدامي انت الامان اللي قلبي ارتاح فيه والدفا اللي بحس بيه انت م بس حبيبتي انت دنيتي انت اختي وروحي انت ملاكي اللي ربنا بعتهولي من أول ما عرفتك وانا م زي الاول بجد كل حاجه بقت ليها طعم تاني الضحكه بقت من القلب والدنيا بقت فيها أمل بقيت بصحي وانا مبسوط عشان انت ف حياتي انابقيت اصحي ع شاتك ع طوللل 😂 يوم ما اصحي الاقيكي م باعته بزعل بجد لان وجودك بيكفيني بقيت بدعي من قلبي انك تفضلي معايا العمر كله 🏠❤️انت اللي غيرتيني للأحسن انت اللي خلتيني اعرف يعني ايه حب حقيقي انت النور اللي دخل قلبي ومفارقتيش انت النسمة اللي بتهدي قلبي وقت الزعل لما بشوفك بضحك من غير ما احس لما بسمع صوتك  برقص لما بتقولي وحشتني بحس اني اسعد انسان انت كل حاجه حلوة حصلتلي انت اللي بخاف عليها من الهوا انت اللي بس اني مش عايز منها غير رضاها انا بحب كل تفاصيلك بحب صوتك بحب ضحكتك بحب عصبيتك بحب طريقتك وكفايه كده بقي 😂 عشان هبطت والكلام عنك عمره ميخلصص بس هقولك شعر الاول 
+
+
+الأذوَاقُ لَيسَت مُتسَاوِيَة ، فَأحدُهُم يَراكَ شَيءٌ عَادِيّ , و الآخَرُ يَراكَ الجَمالُ بِعَينهِِ !
+
+بكَ، أجدُ السلامَ والراحةَ التي أبحثُ عنها.
+
+أُريـدگ…ربّـما تُـجيب هـذه الكلمة …عن تسـاؤلاتـگ…♥♥”
+
+کل شيء استطيع ان اكتفي منهہ الا نظرتيّ لكِك ♫♥.”””
+
+أذكرك أينما نظرت. أنت حياتي...</p>
+
+        <button class="btn" onclick="nextPage('page1','page2')">كملي لسه بدري 😂</button>
+  </section>
+
+  <section class="card page hidden" id="page2">
+    <h2>Memories 1 📸</h2>
+
+    <div class="photo. ">
+      <img src="20260519223428.jpg">
+      <p class="message">اكتب كلام هنا</p>
+    </div>
+
+    <button class="btn" onclick="nextPage('page2','page3')">كملي لسه بدري 😂</button>
+  </section>
+
+  <!-- PAGE 3 -->
+  <section class="card page hidden" id="page3">
+    <h2>Memory 2 📸</h2>
+
+    <div class="photo. ">
+      <img src=20260519223501.jpg>
+      <p class="message">اكتب كلام للصورة</p>
+    </div>
+
+    <div class="nav-btn">
+      <button class="btn" onclick="prevPage('page3','page2')">رجوع</button>
+      <button class="btn" onclick="nextPage('page3','page4')">التالي</button>
+    </div>
+  </section>
+
+  <!-- PAGE 4 -->
+  <section class="card page hidden" id="page4">
+    <h2>Memory 3 📸</h2>
+
+    <div class="photo. ">
+      <img src="20260519223807.jpg">
+      <p class="message">اكتب كلام للصورة</p>
+    </div>
+
+    <div class="nav-btn">
+      <button class="btn" onclick="prevPage('page4','page3')">رجوع</button>
+      <button class="btn" onclick="nextPage('page4','page5')">التالي</button>
+    </div>
+  </section>
+
+  <!-- PAGE 5 -->
+  <section class="card page hidden" id="page5">
+    <h2>Memory 4 📸</h2>
+
+    <div class="photo. ">
+      <img src="20260519223955.jpg">
+      <p class="message">اكتب كلام للصورة</p>
+    </div>
+
+    <div class="nav-btn">
+      <button class="btn" onclick="prevPage('page5','page4')">رجوع</button>
+      <button class="btn" onclick="nextPage('page5','page6')">التالي</button>
+    </div>
+  </section>
+
+  <!-- PAGE 6 -->
+  <section class="card page hidden" id="page6">
+    <h2>Memory 5 📸</h2>
+
+    <div class="photo. ">
+      <img src="https://via.placeholder.com/300x400">
+      <p class="message">اكتب كلام للصورة</p>
+    </div>
+
+    <div class="nav-btn">
+      <button class="btn" onclick="prevPage('page6','page5')">رجوع</button>
+      <button class="btn" onclick="alert('خلصت ❤️')">النهاية</button>
+    </div>
+  </section>
+
+</div>
+
+<script>
+function openGift(){
+  document.getElementById('welcomePage').style.display='none';
+  document.getElementById('giftPage').classList.remove('hidden');
+}
+
+function nextPage(c,n){
+  document.getElementById(c).classList.add('hidden');
+  document.getElementById(n).classList.remove('hidden');
+}
+
+function prevPage(c,p){
+  document.getElementById(c).classList.add('hidden');
+  document.getElementById(p).classList.remove('hidden');
+}
+</script>
+
+</body>
+</html>
